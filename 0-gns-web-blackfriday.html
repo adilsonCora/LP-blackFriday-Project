@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:vtex="http://www.vtex.com.br/2009/vtex-common"
+  xmlns:vtex.cmc="http://www.vtex.com.br/2009/vtex-commerce" lang="pt-br">
+
+<head>
+  <vtex:metaTags />
+  <meta name="controller" content="LandingPageBf" />
+
+  <!-- START - Subtemplate Metatags -->
+  <vtex:template id="0-gns-web-metatags" />
+  <!-- END - Subtemplate Metatags -->
+  <vtex:contentPlaceHolder id="Titulo da ABA" />
+
+  <!-- START - Style e Subtemplate Styles -->
+  <vtex:template id="0-gns-web-styles" />
+  <!-- END - Subtemplate Styles -->
+   
+
+  <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+  <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+  <!-- INICIO - Plugin JQuery select -->
+
+  <!-- Select2 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js"></script>
+    
+<!-- START Rakuten Advertising Tracking -->
+  <script type="text/javascript">
+    (function (url) {
+      /*Tracking Bootstrap Set Up DataLayer objects/properties here*/
+      window.rakutenDataLayer = false; // Set custom DataLayer name if 'DataLayer' conflicts
+    var dln = window.rakutenDataLayer || 'DataLayer';
+    if(!window[dln]){
+        window[dln] = {};
+      }
+      if(!window[dln].events){
+        window[dln].events = {};
+      }
+      window[dln].events.SPIVersion = window[dln].events.SPIVersion || "v3.4.1";
+
+      var loc, ct = document.createElement("script");
+      ct.type = "text/javascript";
+      ct.async = true; ct.src = url; loc = document.getElementsByTagName('script')[0];
+      loc.parentNode.insertBefore(ct, loc);
+      }(document.location.protocol + "//tag.rmp.rakuten.com/126208.ct.js"));
+  </script>
+<!-- END Rakuten Advertising Tracking -->
+    
+</head>
+
+<body>
+      <!-- START: Subtemplate Header -->
+      <vtex:template id="0-gns-web-header" />
+      <!-- END: Subtemplate Header -->
+      
+      <!-- START: Miolo da página -->
+      <main class="main" id="main">
+              <!-- START: Breadcrumb -->
+        <div class="breadcrumb lp-black-friday">
+          <vtex.cmc:breadCrumb />
+        </div>
+        <!-- END: Breadcrumb -->
+        
+        <!-- Texto and Form START-->
+        <div class="text-form-blackFriday">
+          <div class="av-container">
+              <div class="container-texto-imag">
+                <div class="av-row">
+                  <div class="av-col-xs-24">
+                    <vtex:contentPlaceHolder id="Titulo BF" class="texto-titleBf" />
+                    <vtex:contentPlaceHolder id="Logo Loja BF" class="logo-store-Bf" />
+                    <vtex:contentPlaceHolder id="Descricao para Cadastro BF" class="description-store-Bf" />
+                  </div>
+                </div>
+              </div>
+              <div class="container-form-bf">
+                <vtex:contentPlaceHolder id="Formulario Black Friday" />
+              </div>
+          </div>
+        </div>
+        <!-- Texto and Form END-->
+        
+        <!-- Texto Contador START-->
+        <div class="content-counter-bf">
+          <div class="av-container">
+            <div class="container-title-counter">
+              <div class="av-row">
+                <div class="av-col-xs-24">
+                  <div class="title-description-counter">
+                    <h3 class="title-counter title-container-bf">A Black Friday 2024 está chegando na Gpneus!</h3>
+                    <p class="description-text-counter description-text-bf">Garanta os melhores pneus com descontos únicos na Black Friday 2024. <br /> A maior promoção do ano começa em:</p>
+                  </div>
+                  <div class="counter-container">
+                    <vtex:contentPlaceHolder id="HTML do Contador" />
+                    <vtex:contentPlaceHolder id="Manipular o Valor do Contador" />
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+        </div>
+        <!--  Texto Contador END-->
+        
+        <!-- Texto e Deals BF START-->
+        <div class="content-deals-bf">
+          <div class="av-container">
+              <div class="container-texto-pre-marcas">
+                <div class="av-row">
+                  <div class="av-col-xs-24">
+                    <div class="container-title-deals">
+                      <h3 class="title-container-bf title-container-deals-bf"> Por que comprar na Gpneus? </h3>
+                    </div>
+                    <div class="deals-container">
+                      <vtex:contentPlaceHolder id="Barra de Benefícios" />
+                    </div>
+                    <div class="container-text-description-deals">
+                      <p class="description-text-bf description-text-deals">
+                        <vtex:contentPlaceHolder id="Texto Seo Comprar na Gpneus" />
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <!-- Texto e Deals BF END-->
+        
+        <!-- Texto e Categoria BF START-->
+        <div class="content-category-bf">
+          <div class="av-container">
+              <div class="container-texto-pos-marcas">
+                <div class="av-row">
+                  <div class="av-col-xs-24">
+                    <div class="container-title-category">
+                      <h3 class="title-container-bf title-container-category-bf"> Descubra as principais categorias da Gpneus: </h3>
+                    </div>
+                    <vtex:contentPlaceHolder id="Carressel de Categorias" class="category-bf" />
+                    <div class="container-text-description-category">
+                      <p class="description-text-bf description-text-category">
+                         <vtex:contentPlaceHolder id="Texto Seo Categorias" />
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <!-- Texto e Categoria BF END-->
+        
+        <!-- Texto e Cupons BF START-->
+        <div class="contant-cupoms">
+          <div class="av-container">
+            <div class="container-texto-cupons-bf">
+              <div class="av-row">
+                <div class="av-col-xs-24">
+                  <div class="container-title-card-cupoms">
+                    <h3 class="title-container-cupom-bf"> Aproveite os <strong> cupons de desconto </strong> na sua primeira compra! </h3>
+                  </div>
+                  <vtex:contentPlaceHolder id="Cards de Cupons" class="cards-cupom-bf" />
+                  <div class="container-text-description-card-cupoms">
+                    <p class="description-text-bf description-text-card-cupoms">
+                      <a href="https://ajuda.gpneus.com/hc/pt-br/articles/27470914921495-Cupom-de-Desconto" target="_blank"> Clique aqui </a> para conferir regras e saber como utilizar o seu cupom de desconto.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      <!-- Texto e Cupons BF END-->
+      
+      <!-- Texto e Marcas BF START-->
+        <div class="content-brands-bf">
+          <div class="av-container">
+              <div class="container-texto-brands-bf">
+                <div class="av-row">
+                  <div class="av-col-xs-24">
+                    <div class="container-title-brands-bf">
+                      <h3 class="title-container-brand-bf title-bf"> Marcas que você encontra na Gpneus: </h3>
+                    </div>
+                    <vtex:contentPlaceHolder id="Marcas na Gpneus" class="brands-gpneus"/>
+                    <div class="container-text-description-brands">
+                      <p class="description-text-bf description-text-brands">
+                        Aproveite a oportunidade para comprar pneus das principais marcas do mercado, como 
+                        <strong>Continental, Hankook, Kumho, Nexen, Xbri e Durable, </strong> com preços que você nunca viu antes!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <!-- Texto e Marcas BF END-->
+        
+        <!-- Vitrine Mais Vendidos START-->
+        <div class="shelf-lp-bf">
+          <div class="home-products home-products-1">
+            <div class="av-container">
+              <div class="av-row">
+                <div class="av-col-xs-24 ">
+                  <vtex:contentPlaceHolder id="Produtos Vitrine BF" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Vitrine Mais Vendidos END-->
+        
+        <!-- Chame no WhatsApp BF START-->
+        <div class="content-call-whatsapp-bf">
+          <div class="av-container">
+              <div class="container-texto-call-whatsapp-bf">
+                <div class="av-row">
+                  <div class="av-col-xs-24">
+                    <div class="container-whatsapp-call">
+                      <a href="https://abrir.link/QGCQX" target="_blank">
+                        <span></span>
+                      </a>
+                      <p>
+                        <strong>Horário do atendimento online:</strong> <br />
+                        Segunda à quinta das 08h às 18h <br /> Sexta das 08h às 17h
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <!-- Chame no WhatsApp BF END-->
+        
+        <!-- Texto Nossas Redes Sociais START-->
+        <div class="nossas-redes-sociais">
+          <div class="av-container">
+              <div class="content-our-social-media">
+                <div class="av-row">
+                  <div class="av-col-xs-24">
+                    <div class="container-nossas-redes-sociais">
+                      <p>Conheça nossas redes sociais:</p>
+                      <ul>
+                        <li><a href="https://www.youtube.com/channel/UCpRrkgHH37q2C4LLhgP23hQ" target="_blank">
+                          <img src="/arquivos/youtube-bf.png" alt="meta" />
+                        </a></li>
+                        <li><a href="https://www.instagram.com/gpneus.oficial/" target="_blank">
+                          <img src="/arquivos/instagram-bf.png" alt="Instagram" />
+                        </a></li>
+                        <li><a href="https://www.facebook.com/Gpneusoficial/" target="_blank">
+                          <img src="/arquivos/meta-bf.png" alt="Youtube" />
+                        </a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <!-- Texto Nossas Redes Sociais END-->
+        
+        <!-- Perguntas e Respostas Frequentes START-->
+        <div class="content-duvidas-frequentes">
+          <div class="av-container">
+              <div class="container-duvidas-frequentes">
+                <div class="av-row">
+                  <div class="av-col-xs-24">
+                    <div class="container-title-accordion">
+                      <h3 class="title-container-bf title-container-duvidas-frequente-bf"> Dúvidas frequentes sobre a Black Friday na Gpneus: </h3>
+                      <vtex:contentPlaceHolder id="Título e Textos de Accordions" class="container-accordion"/>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <!-- Perguntas e Respostas Frequentes END-->
+        
+        
+      </main>
+      <!-- END: Miolo da página -->
+      
+        <!-- START: Subtemplate Generico -->
+      <vtex:template id="0-gns-web-generico" />
+      <!-- END: Subtemplate Generico -->
+    
+      <!-- START: Subtemplate Footer -->
+      <vtex:template id="0-gns-web-footer" />
+      <!-- END: Subtemplate Footer -->
+      
+      <!-- START: Scripts e Subtemplate Scripts -->
+      <vtex:template id="0-gns-web-scripts" />
+      <script type="text/javascript" id="" src="//gpneusbr.api.useinsider.com/ins.js?id=10008547"></script>
+      <!-- END: Subtemplate Scripts -->
+</body>
+
+</html>

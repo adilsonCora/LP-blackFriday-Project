@@ -1,0 +1,1279 @@
+
+body.blackfriday-lp{
+    background-color: #151515;
+    color: #FFFFFF;
+    .header__menu .av-container{
+      max-width: 100%;
+    }
+    .av-container{
+      max-width: 1262px;
+      width: 100%;
+      @media(max-width: 768px){
+        max-width: 100%;
+      }
+    }
+
+
+    @media(max-width: 768px){
+      .content-deals-bf,
+      .content-brands-bf,
+      .content-duvidas-frequentes{
+        .av-row{
+          margin: 0;
+          .av-col-xs-24{
+            padding: 0;
+          }
+        }
+      }
+    }
+
+
+    .text-form-blackFriday{
+      @media(max-width: 768px){
+        padding: 0 20px;
+      }
+      .av-container{
+        max-width: 1262px;
+        min-height: 436px;
+        border-radius: 8px;
+        border: 2px solid #E30613;
+        display: flex;
+        justify-content: center;
+        gap: 7rem;
+        align-items: center;
+        @media(max-width: 768px){
+          flex-direction: column;
+          max-width: 100%;
+          min-height: 761px;
+          padding: 30px 20px 0;
+          gap: 0;
+        }
+      }
+      .container-texto-imag{
+        .av-col-xs-24{
+          p{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #E30613;
+            font-weight: bold;
+            font-size: 100px;
+            line-height: 75px;
+            margin-bottom: 0;
+            margin-top: 60px;
+            @media(max-width: 768px){
+              margin: 0;
+              font-size: 75px;
+              line-height: 57px;
+            }
+            span{
+              color: #FFFFFF;
+            }
+          }
+          div{
+            &.box-banner{
+              a{
+                display: flex;
+                justify-content: center;
+                img{
+                  max-width: 175px;
+                  @media(max-width: 768px){
+                    max-width: 143px;
+                  }
+                }
+              }
+            }
+            &:last-child{
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              p{
+                color: #fff;
+                font-size: 20px;
+                max-width: 343px;
+                font-weight: bold;
+                line-height: 26px;
+                text-align: center;
+                margin-top: 15px;
+                @media(max-width: 768px){
+                  min-width: 300px;
+                }
+                &:last-child{
+                  font-size: 18px;
+                  font-weight: 400;
+                  margin: 10px 0 40px 0;
+                  @media(max-width: 768px){
+                    font-size: 14px;
+                    font-weight: 400;
+                    margin: 16px 0 15px 0;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .content-counter-bf{
+      .av-container{
+        @media(max-width: 768px){
+          .av-col-xs-24{
+            padding: 0;
+          }
+          padding: 0 15px;
+        }
+      }
+      .container-title-counter{
+        .title-description-counter{
+          .title-counter{
+            @media(max-width: 768px){
+              max-width: 300px;
+              margin: auto;
+              padding-top: 2.5rem;
+              font-size: 22px;
+            }
+            font-size: 32px;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 0;
+          }
+        }
+        .counter-container{
+          @media(max-width: 768px){
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+          }
+        }
+      }
+    }
+
+    .description-text-bf{
+      font-size: 18px;
+      text-align: center;
+      font-weight: 400;
+      @media(max-width: 768px){
+        font-size: 16px;
+        max-width: 358px;
+        margin: auto;
+        &.description-text-counter{
+          padding: 13px 0 35px 0;
+        }
+        &.description-text-card-cupoms{
+          padding: 25px 0;
+        }
+      }
+      &.description-text-deals{
+        max-width: 940px;
+        margin: auto;
+        line-height: 22px;
+        @media(max-width: 768px){
+          max-width: 358px;
+          padding-top: 12px;
+        }
+      }
+      &.description-text-category{
+        max-width: 1000px;
+        margin: auto;
+        padding-bottom: 40px;
+        @media(max-width: 768px){
+          padding: 20px 0;
+          max-width: 358px;
+        }
+      }
+      &.description-text-card-cupoms{
+        a{
+          color: #ffffff;
+        }
+      }
+      &.description-text-brands{
+        @media(min-width: 992px){
+          max-width: 935px;
+        }
+        margin: 3.5rem auto 0;
+      }
+    }
+
+    h3.title-container-bf{
+      font-size: 28px;
+      text-align: center;
+      font-weight: bold;
+      @media(max-width: 768px){
+        font-size: 20px;
+      }
+      &.title-container-deals-bf{
+        @media(max-width: 768px){
+          margin: 25px 0 13px 0;
+        }
+        margin: 35px 0 20px 0;
+      }
+      &.title-container-category-bf{
+        margin: 4rem 0 20px 0;
+        @media(max-width: 768px){
+          padding: 2.5rem 0 5px 0;
+          max-width: 300px;
+          margin: auto;
+        }
+      }
+      &.title-container-duvidas-frequente-bf{
+        margin: 5rem 0 2.5rem 0;
+        @media(max-width: 768px){
+          padding: 3rem 0 0;
+          font-size: 18px;
+          max-width: 358px;
+          margin: auto;
+        }
+      }
+    }
+
+    .breadcrumb.lp-black-friday{
+      @media(max-width: 768px){
+        display: flex;
+        justify-content: flex-start;
+        padding-left: 20px;
+        max-width: 100%;
+      }
+      max-width: 1262px;
+      margin: auto;
+      padding: 18px 0;
+      .bread-crumb{
+        margin-left: 0;
+        a {
+          display: flex;
+          gap: 1rem;
+          &::before{
+            content: 'Início';
+            font-size: 14px;
+            color: #ffffff;
+            font-weight: 400;
+          }
+          span{
+            display: flex;
+            gap: .5rem;
+            &::after{
+              content: 'Black Friday';
+              color: #ffffff;
+              font-weight: bold;
+              font-size: 14px;
+            }
+            &::before{
+              content: '>';
+              font-size: 14px;
+              color: #ffffff;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+    }
+
+
+    //countDown Inicio
+    #countdown-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: .5rem;
+  
+      @media(max-width: 992px) {
+        max-width: 358px;
+      }
+  
+      @media(max-width: 360px) {
+        flex-wrap: wrap;
+      }
+    }
+  
+    #countdown-days,
+    #countdown-hours,
+    #countdown-minutes,
+    #countdown-seconds {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0 .7rem;
+  
+      @media(max-width: 992px) {
+        margin: 0 .1rem;
+      }
+    }
+  
+    .countdown-text {
+      padding-top: .5rem;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 21.6px;
+      text-align: center;
+      color: #EBE6D7;
+      text-transform: lowercase;
+  
+      @media(max-width: 992px) {
+        font-size: 16px;
+        line-height: 19.2px;
+        text-align: center;
+      }
+    }
+  
+    .countdown-numbers {
+      min-width: 136px;
+      min-height: 100px;
+      border-radius: 8px;
+      background: #E30613;
+      font-size: 60px;
+      font-weight: 700;
+      line-height: 75.6px;
+      text-align: center;
+      color: #EBE6D7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  
+      @media(max-width: 992px) {
+        min-width: 82px;
+        min-height: 60.3px;
+        font-size: 38px;
+        line-height: 47.88px;
+      }
+    }
+  
+    .countdownRow {
+      display: flex;
+      justify-content: center;
+    }
+  
+    .countdown-separator {
+      display: none;
+    }
+    //countDown Fim
+
+    //Form Inicio
+    .container-form-bf{
+      height: 100%;
+      min-height: 315px;
+      .captationForm {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        justify-content: center;
+    
+        @media(max-width: 992px) {
+          width: 100%;
+        }
+      }
+    
+      .contentInput {
+        width: 434px;
+        height: 48px;
+        border-radius: 8px;
+        background: #5F5F5F;
+        border: none;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19.2px;
+        text-align: left;
+        padding-left: 22px;
+        &::placeholder{
+          color: #C3C3C3;
+        }
+    
+        @media(max-width: 992px) {
+          width: 100%;
+        }
+      }
+
+      .containerForm{
+        margin-bottom: 18px;
+        position: relative;
+        p{
+          position: absolute;
+        }
+      }
+    
+      .labelAccept {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 16.8px;
+        text-align: left;
+        color: #DDDDDD;
+        display: flex;
+      }
+    
+      .contentSubmitButton {
+        display: flex;
+        justify-content: center;
+        padding-top: 22px;
+      }
+    
+      .submitButton {
+        text-transform: uppercase;
+        width: 142px;
+        height: 48px;
+        border-radius: 8px;
+        background: #2BA346;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 20px;
+        text-align: center;
+        color: #ffffff;
+        cursor: pointer;
+        border: none;
+    
+        &:hover {
+          background: #156427;
+        }
+      }
+      .checkbox {
+        appearance: none;
+        border: 1px solid #DDDDDD;
+        min-width: 16px;
+        height: 16px;
+        border-radius: 4px;
+        background-color: transparent;
+        cursor: pointer;
+        position: relative;
+        &:checked {
+          background-color: #E30613;
+          border-color: #E30613;
+          &::after{
+            content: '✔';
+            font-size: 12px;
+            color: white;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+          }
+        }
+      }
+      .labelAccept {
+        align-items: center;
+        gap: 8px;
+      }
+      .labelAcceptNews,
+      .labelAcceptPrivacy {
+        margin-bottom: 8px;
+
+        @media(max-width: 992px) {
+          max-width: 302px;
+        }
+      }
+    
+      .error {
+        margin: 0;
+        color: #E30613;
+      }
+    
+      .errorAcceptPrivacy {
+        margin-top: 10px;
+      }
+    }
+    //Form Fim
+
+    //Deals INICIO
+    .content-deals-bf{
+      .av-container{
+        @media(max-width: 768px){
+          padding: 0;
+          max-width: 100%;
+        }
+        .container-texto-pre-marcas{
+          margin: 10px 0;
+        }
+      } 
+    }
+    .deals-container{
+      @media(max-width: 768px){
+        padding-left: 20px;
+        .slick-dots{
+          bottom: -25px;
+        }
+      }
+      .deals-bf{
+        padding: 0;
+        margin-bottom: 35px;
+        .deals-black-friday{
+          list-style: none;
+          background-color: #5F5F5F;
+          min-width: 239px;
+          border-radius: 8px;
+          min-height: 94px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          div p{
+            font-size: 18px;
+            font-weight: bold;
+            line-height: 22px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            gap: 1.8rem;
+            margin-top: 2.3rem;
+            justify-content: center;
+            &::before{
+              content: '';
+              display: flex;
+              width: 37px;
+              height: 37px;
+              background-repeat: no-repeat;
+              background-size: 100%;
+            }
+          }
+          &.deals-black-friday1{
+            div p::before{
+              background-image: url(https://www.gpneus.com/arquivos/GeoAlt__bf.png);
+            }
+          }
+          &.deals-black-friday2{
+            div p::before{
+              background-image: url(https://www.gpneus.com/arquivos/icon-truck___bf.png);
+            }
+          }
+          &.deals-black-friday3{
+            div p::before{
+              background-image: url(https://www.gpneus.com/arquivos/Tags__bf.png);
+            }
+          }
+          &.deals-black-friday4{
+            div p::before{
+              background-image: url(https://www.gpneus.com/arquivos/icon-credit-card___bf.png);
+            }
+          }
+          &.deals-black-friday5{
+            div p::before{
+              background-image: url(https://www.gpneus.com/arquivos/Gift__bf.png);
+            }
+          }
+
+        }
+        .slick-slider .slick-track,
+        .slick-slider .slick-list{
+          @media(min-width: 992px){
+            width: 100% !important;
+          }
+        }
+        .slick-slide{
+          margin: 0px 5px;
+        }
+      }
+    }
+    //Deals FIM
+
+    .ul-categorias{
+      @media(max-width: 768px){
+        .slick-dots{
+          bottom: -11px;
+        }
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+      }
+      padding: 0;
+      .categoria-bf{
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        img{
+          border: 2px solid #E30613;
+          border-radius: 11px;
+          max-width: 152.84px;
+          min-height: 152.84px;
+          width: 100%;
+          height: auto;
+        }
+        p{
+          font-size: 15px;
+          font-weight: 400;
+          text-align: center;
+          line-height: normal;
+          margin-top: 6px;
+        }
+      }
+      .slick-slider .slick-track,
+      .slick-slider .slick-list{
+        @media(min-width: 992px){
+          width: 100% !important;
+        }
+        
+      }
+      .slick-track{
+        @media(min-width: 992px){
+          width: 100% !important;
+          max-width: 1000px;
+          display: flex;
+          justify-content: center;
+        }
+      }
+      .slick-slide{
+        margin: 0 20px;
+        @media(max-width: 768px){
+          margin: 0 7px;
+        }
+      }
+    }
+
+    //Cumpom INICIO
+    .contant-cupoms{
+      .av-container {
+        max-width: 100%;
+        background-color: #2B2B2B;
+        @media(max-width: 768px){
+          padding: 0;
+        }
+        .container-texto-cupons-bf{
+          .av-row{
+            @media(max-width: 768px){
+              width: 100%;
+              max-width: 100%;
+              margin: 0;
+            }
+            display: flex;
+            .av-col-xs-24{
+              padding: 0;
+              max-width: 1050px;
+              height: 100%;
+              display: flex;
+              flex-direction: column;
+              margin: auto;
+              width: 100%;
+              align-items: center;
+              padding-top: 40px;
+              padding-bottom: 20px;
+              @media(max-width: 768px){
+                max-width: 100%;
+                padding-top: 30px;
+              }
+              .card-cupom-ul{
+                display: flex;
+                gap: 2.5rem;
+                padding: 0;
+                justify-content: space-between;
+                width: 100%;
+                @media(max-width: 768px){
+                  padding-left: 20px;
+                }
+                .card-cupom-li{
+                  background-color: #151515;
+                  min-width: 320px;
+                  min-height: 347px;
+                  border-radius: 8px;
+                  list-style: none;
+                  display: flex !important;
+                  justify-content: space-evenly;
+                  align-items: center;
+                  @media(max-width: 768px){
+                    min-width: 253px;
+                    min-height: 275px;
+                  }
+                  .card-cupom{
+                    display: flex;
+                    flex-direction: column;
+                    padding: 0 10px;
+                    height: 100%;
+                    justify-content: center;
+                    max-height: 100%;
+                    p{
+                      margin: 0;
+                      &.price-cupom{
+                        font-size: 30px;
+                        line-height: normal;
+                        font-weight: 400;
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        justify-content: center;
+                        max-height: 78px;
+                        letter-spacing: 3px;
+                        @media(max-width: 768px){
+                          font-size: 24px;
+                        }
+                        span{
+                          font-size: 80px;
+                          font-weight: bold;
+                          letter-spacing: -5px;
+                          padding-right: 6px;
+                          @media(max-width: 768px){
+                            font-size: 60px;
+                          }
+                        }
+                      }
+                      &.titulo-cupom{
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        font-size: 28px;
+                        font-weight: bold;
+                        line-height: 29px;
+                        margin-bottom: 25px;
+                        @media(max-width: 768px){
+                          font-size: 22px;
+                          line-height: 21px;
+                        }
+                        span{
+                          @media(max-width: 768px){
+                            font-size: 12px;
+                          }
+                          font-size: 16px;
+                          font-weight: 400;
+                        }
+                      }
+                      &.cupom-aplicado{
+                        font-size: 26px;
+                        text-align: center;
+                        font-weight: bold;
+                        position: relative;
+                        z-index: 1;
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: center;
+                        align-items: center;
+                        @media(max-width: 768px){
+                          font-size: 20px;
+                        }
+                        &::before{
+                          content: '';
+                          display: flex;
+                          width: 232px;
+                          height: 56px;
+                          background-repeat: no-repeat;
+                          background-size: 100%;
+                          background-image: url(https://www.gpneus.com/arquivos/Rectangle-lp-bf.png);
+                          position: absolute;
+                          z-index: -1;
+                          @media(max-width: 768px){
+                            width: 183px;
+                            height: 45px;
+                          }
+                        }
+                        span{
+                          background-color: #151515;
+                          width: 182px;
+                          margin-left: 30px;
+                          @media(max-width: 768px){
+                            border-radius: 6px;
+                            width: 139px;
+                          }
+                        }
+                      }
+                      &.descricao-cupom{
+                        font-size: 14px;
+                        font-weight: 400;
+                        text-align: center;
+                        max-width: 320px;
+                        padding-top: 20px;
+                        @media(max-width: 768px){
+                          max-width: 198px;
+                          font-size: 12px;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+              .container-title-card-cupoms{
+                width: 100%;
+                @media(max-width: 768px){
+                  padding: 0 15px;
+                  position: relative;
+                  &::before{
+                    content: '';
+                    display: flex;
+                    width: 36px;
+                    height: 36px;
+                    background-repeat: no-repeat;
+                    background-size: 100%;
+                    background-image: url(https://www.gpneus.com/arquivos/Camada_bf.png);
+                    top: 50%;
+                    transform: translateY(-70%);
+                    left: 30px;
+                    position: absolute;
+                  }
+                }
+                .title-container-cupom-bf{
+                  text-align: center;
+                  min-height: 62px;
+                  align-items: center;
+                  display: flex;
+                  justify-content: center;
+                  background-color: #E30613;
+                  font-size: 26px;
+                  border-radius: 15px;
+                  font-weight: 400;
+                  margin: 0 0 10px 0;
+                  gap: 7px;
+                  @media(max-width: 768px){
+                    text-align: left;
+                    min-height: 100%;
+                    display: inline-block;
+                    background-color: #E30613;
+                    font-size: 19px;
+                    border-radius: 15px;
+                    font-weight: 400;
+                    margin: 0 0 10px 0;
+                    padding: 20px 20px 20px 60px;
+                  }
+                  @media(max-width: 382px){
+                    font-size: 17px;
+                  }
+                  @media(min-width: 992px){
+                    &::before{
+                      content: '';
+                      display: flex;
+                      width: 41px;
+                      height: 41px;
+                      background-repeat: no-repeat;
+                      background-size: 100%;
+                      background-image: url(https://www.gpneus.com/arquivos/Camada_bf.png);
+                      margin-right: 10px;
+                    }
+                  }
+                }
+              }
+              .slick-slider .slick-track,
+              .slick-slider .slick-list{
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                @media(max-width: 768px){
+                  width: 100% !important;
+                }
+              }
+              .slick-slide{
+                @media(max-width: 768px){
+                  width: 253.6px !important;
+                  margin-right: 15px;
+                }
+                @media(min-width: 992px){
+                  width: 320px !important;
+                  &:nth-child(2n){
+                    margin: 0 44px;
+                  }
+                }
+              }
+              .slick-dots{
+                @media(max-width: 768px){
+                  bottom: -21px;
+                      width: 100%;
+                      max-width: -webkit-fill-available;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    //Cupom FIM
+
+    //vitrine INICIO
+    .shelf-lp-bf{
+      .av-col-xs-24 {
+        padding: 0;
+        .slick-initialized .slick-slide > div{
+          .shelf-item{
+            background-color: #fff;
+            margin: 0 5px;
+          }
+         .shelf-item__product-field li{
+            color: #151515;
+          }
+          .shelf-item__installments{
+            color: #151515;
+          }
+          .shelf-item__btns{
+            .shelf-item__btn-more{
+              @media(max-width: 768px){
+                min-width: 100%;
+              }
+            }
+          }
+          .shelf-item__buy-info{
+            @media(max-width: 768px){
+              width: 100%;
+            }
+          }
+        }
+        .main-shelf > h2{
+          margin: 0 0 15px 0;
+          font-size: 22px;
+          font-weight: bold;
+          line-height: normal;
+          text-align: left;
+          color: #ffffff;
+          @media(max-width: 768px){
+            padding: 0 15px 10px;
+            margin: 0;
+            font-size: 16px;
+          }
+          &::before{
+          background: none;
+          position: relative;
+          }
+        }
+        .main-shelf .slick-dots{
+          @media(max-width: 768px){
+            bottom: 0;
+            padding-right: 4rem;
+            max-width: -webkit-fill-available;
+          }
+        }
+      }
+
+    }
+    //Vitrine FIM
+    .title-bf{
+      font-size: 22px;
+      font-weight: bold;
+      line-height: normal;
+      text-align: left;
+      color: #ffffff;
+      margin-top: 4.5rem;
+      @media(max-width: 768px){
+        padding: 0 15px;
+        margin-top: 3rem;
+        font-size: 16px;
+      }
+    }
+    //Marcas INICIO
+    .content-brands-bf{
+      .av-container{
+        padding: 0;
+        .container-texto-brands-bf{
+          .card-cupom-ul{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            position: relative;
+            @media(max-width: 768px){
+              padding-left: 15px;
+            }
+            .card-cupom-li{
+              list-style: none;
+              img{
+                @media(max-width: 768px){
+                  max-width: 132.91px;
+                  max-height: 72.05px;
+                  object-fit: contain;
+                }
+              }
+            }
+            .slick-arrow{
+              width: 30px;
+              height: 30px;
+              background-size: 100%;
+              background-color: transparent;
+              background-position: center;
+              background-repeat: no-repeat;
+              border: 0;
+              position: absolute;
+              top: 50%;
+              transform: translateY(-50%);
+              &.slick-next{
+                background-image: url(https://www.gpneus.com/arquivos/arrow-rigth-bf.png);
+                z-index: 9;
+                right: 2px;
+              }
+              &.slick-prev{
+                background-image: url(https://www.gpneus.com/arquivos/arrow-left-bf.png);
+                left: -16px;
+                z-index: 9;
+              }
+            }
+            .slick-slider .slick-track,
+            .slick-slider .slick-list{
+              @media(max-width: 768px){
+                width: 100% !important;
+              }
+            }
+            .slick-dots{
+              bottom: -15px;
+              max-width: -webkit-fill-available;
+            }
+            .slick-slide{
+              margin-right: 8px;
+            }
+          }
+        }
+      }
+    }
+    //Marcas FIM
+
+    //chama no whatsapp INICIO
+    .content-call-whatsapp-bf{
+      .av-container{
+        @media(max-width: 768px){
+          padding: 0 15px;
+          max-width: 100%;
+          .av-row{
+            margin: 0;
+            .av-col-xs-24{
+              padding: 0;
+            }
+          }
+        }
+        .container-whatsapp-call{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 6rem 0;
+          gap: 2rem;
+          @media(max-width: 768px){
+            flex-direction: column;
+            padding: 0;
+            gap: 0rem;
+          }
+          a {
+          
+              display: flex;
+              width: 100%;
+              justify-content: center;
+              @media(min-width: 992px){
+                max-width: 637px;
+              }
+
+            span{
+              background-image: url(https://www.gpneus.com/arquivos/call-whatsapp-bf.png);
+              background-repeat: no-repeat;
+              width: 100%;
+              min-height: 146px;
+              height: 100%;
+              max-width: 100%;
+              @media(max-width: 768px){
+                max-width: 358px;
+                background-image: url(https://www.gpneus.com/arquivos/call-whatsapp-mobile-bf.png);
+                width: 100%;
+                min-height: 115px;
+                height: 100%;
+                background-size: contain;
+              }
+            }
+          }
+          p{
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 25px;
+            text-align: left;
+            @media(max-width: 768px){
+              font-size: 16px;
+              margin-top: 0;
+              line-height: 22px;
+              text-align: center;
+            }
+            strong{
+              font-size: 22px;
+              line-height: 45px;
+              @media(max-width: 768px){
+                font-size: 18px;
+                line-height: 45px;
+              }
+            }
+          }
+        }
+      }
+    }
+    //chama no whatsapp FIM
+
+    //Conheça nossas redes sociais INICIO
+    .nossas-redes-sociais{
+      .av-container{
+        max-width: 100%;
+        background-color: #E30613;
+        .container-nossas-redes-sociais{
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          justify-content: center;
+          max-width: 616px;
+          margin: auto;
+          gap: 2.5rem;
+          @media(max-width: 768px){
+            flex-direction: column;
+            max-width: 100%;
+            gap: 0;
+            padding: 25px 0;
+          }
+          p{
+            @media(max-width: 768px){
+              font-size: 18px;
+              margin-top: 0;
+            }
+            font-size: 28px;
+            font-weight: bold;
+            line-height: 18px;
+            text-align: center;
+          }
+          ul{
+            @media(max-width: 768px){
+              margin: 0;
+            }
+            padding: 0;
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: center;
+            justify-content: center;
+            gap: 3.5rem;
+            li{
+              list-style: none;
+              &:first-child{
+                a img{
+                  @media(max-width: 768px){
+                    max-width: 33.76px;
+                    max-height: 23.63px;
+                  }
+                  max-height: 31.79px;
+                  max-width: 45.42px;
+                }
+              }
+              &:nth-child(2n){
+                a img{
+                  max-height: 44.06px;
+                  max-width: 44.09px;
+                  @media(max-width: 768px){
+                    max-width: 32.77px;
+                    max-height: 32.75px;
+                  }
+                }
+              }
+              &:last-child{
+                a img{
+                  max-width: 25.74px;
+                  max-height: 49.96px;
+                  @media(max-width: 768px){
+                    max-width: 18.13px;
+                    max-height: 37.14px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    //Conheça nossas redes sociais FIM
+
+    //Accordion INICIO
+    .content-duvidas-frequentes{
+      .av-container{
+        padding: 0;
+        .container-duvidas-frequentes{
+          padding-bottom: 4rem;
+          .container-title-accordion{
+            .accordion {
+              width: 100%;
+              max-width: 1260px;
+              margin: auto;
+              @media(max-width: 768px){
+                max-width: 100%;
+                padding: 0 15px;
+              }
+              .accordion-item {
+                margin: 20px 0;
+                overflow: hidden;
+                min-height: 63px;
+                @media(max-width: 768px){
+                  min-height: 66px;
+                  max-width: 358px;
+                  margin: 20px auto;
+                  &:first-child{
+                    .accordion-title{
+                      &::after{
+                        content: '';
+                        width: 31px;
+                      }
+                    }
+                  }
+                  &:nth-child(2n){
+                    .accordion-title{
+                      &::after{
+                        content: '';
+                        width: 33px;
+                      
+                      }
+                    }
+                  }
+                }
+              }
+              
+              .accordion-title {
+                @media(max-width: 768px){
+                  font-size: 16px;
+                  gap: 3rem;
+                  padding: 15px 20px;
+                }
+                border-radius: 8px;
+                padding: 15px 30px;
+                font-size: 22px;
+                font-weight: bold;
+                background-color: #2B2B2B;
+                color: #fff;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                &.opened{
+                  border-radius:8px 8px 0 0;
+                  &::after{
+                    -webkit-transform: rotate(180deg);
+                    -moz-transform: rotate(180deg);
+                    -o-transform: rotate(180deg);
+                    -ms-transform: rotate(180deg);
+                
+                    transform: rotate(180deg);
+                  }
+                }
+                &::after{
+                  content: '';
+                  background-image: url(https://www.gpneus.com/arquivos/Vector-accordion-down-bf.png);
+                  background-repeat: no-repeat;
+                  width: 22.5px;
+                  height: 15.5px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  transition: all .5s;
+                }
+              }
+              
+              .accordion-content {
+                padding: 0 3rem 2rem 3.5rem;
+                font-size: 18px;
+                font-weight: 300;
+                color: #fff;
+                display: none;
+                background-color: #2B2B2B;
+                border-radius: 0 0 8px 8px;
+                text-align: left;
+                @media(max-width: 768px){
+                  padding: 0 2rem 3rem 2rem;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    // Accordion FIM
+    
+    .slick-dots{
+      li{
+        margin: 0 3px;
+        button{
+          width: 7px;
+          height: 7px;
+          border: 0.8px solid #fff;
+        }
+        &.slick-active{
+          button{
+            width: 6px !important;
+            height: 6px !important;
+            border: 1.2px solid #E30613 !important;
+          }
+        }
+      }
+    }
+
+}
